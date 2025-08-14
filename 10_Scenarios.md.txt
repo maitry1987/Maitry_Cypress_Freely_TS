@@ -1,0 +1,113 @@
+
+Scenario 1 — Homepage Load
+URL: https://app.freely.me
+Objective: Verify that the homepage loads correctly.
+Steps:
+1.	Open the homepage.
+2.	Verify the page loads without errors.
+3.	Check that the “Choose your Country of residency” text is visible.
+4.	Select Country as "Australia" by clicking on it
+5.      Verify URL includes 'au'
+
+Scenario 2 — Get a Quote Flow (Positive)
+URL: https://app.freely.me
+Objective: Verify that the "Get a Quote" flow works with valid inputs.
+Steps:
+1.	Open the homepage.
+2.	Select “Australia” from the “Choose your Country of residency”.
+3.	Verify redirection to the quote form page: https://app.freely.me/quote/au/trip-destinations.
+4.	Select destination “Germany” and click Next.
+5.	Pick Departing and Returning dates from the calendar and click Next.
+6.	Verify navigation to: https://app.freely.me/quote/us/trip-travellers.
+7.	Fill in traveller date of birth.
+8.	Click Get Quote.
+9.	Verify successful navigation to: https://app.freely.me/quote/us/my-quote.
+
+Scenario 3 — Get a Quote Flow (Negative)
+URL: https://app.freely.me
+Objective: Verify error handling in the quote flow.
+Steps:
+1.	Open the homepage and select “Australia” as country.
+2.	Navigate to the quote form page.
+3.	Leave destination field empty and click Next → verify error message is displayed.
+4.	Enter invalid date ranges (e.g., end date before start date) → verify error message appears.
+5.	Leave traveller date of birth empty → verify validation prevents submission.
+
+
+Scenario 4 — FAQ Access
+URL: https://www.freely.me/us/faq
+Objective: Verify FAQ page accessibility and readability.
+Steps:
+1.	Navigate to the FAQ page.
+2.	Verify the page loads without errors.
+3.	Check that key questions like “How do I get a quote from the app?” are visible.
+4.	Click a question and confirm that the answer displays correctly.
+
+Scenario 5 — Mobile Responsiveness
+URL: https://app.freely.me
+Objective: Ensure the homepage layout works on mobile devices.
+Steps:
+1.	Open the homepage on a mobile device or simulate mobile in DevTools.
+2.	Verify that “Choose your Country” is visible and functional.
+3.	Check that text, images, and sections are readable without zooming.
+4.	Verify all buttons and links are tappable and navigable.
+
+Scenario 6 — Footer and Contact Information
+Objective: Verify footer content and contact info are accessible.
+Steps:
+1.	Scroll to the footer section.
+2.	Click each link , ensure it navigates correctly.
+3.	© Copyright 2024 | Freely is backed by Cover-More, a Zurich Company should be visible.
+4.      Repeat for all the links 
+
+Scenario 7 — Policy Information Section 
+URL: https://www.freely.me/us/travel-insurance-policy
+Objective: Verify policy details are accessible and readable.
+Steps:
+1.	Navigate to the policy information page.
+2.	Select a state from the dropdown.
+3.	Verify Current Travel Insurance Policy and Previous Travel Insurance Policy sections are available.
+4.	Click on each policy ,verify PDF is generated/downloaded successfully.
+5.	Check headings and content are readable.
+
+Scenario 8 — Navigation Between Pages
+URL: https://app.freely.me
+Objective: Verify smooth navigation between homepage, quote flow, FAQ, and policy pages.
+Steps:
+1.	From homepage, select “Australia” → navigate to quote page.
+2.	Complete the quote form to reach My Quote page.
+3.	Navigate to FAQ page → verify it loads correctly.
+4.	Navigate to Policy page → verify it loads correctly.
+5.	Use browser back/forward → ensure pages render correctly without errors.
+
+Scenario 9— Verify Logo in Header Section 
+Objective:
+ Verifies that the Freely logo is available in Header section of below pages
+ https://www.freely.me/au
+ https://www.freely.me/au/get-help
+ https://www.freely.me/au/make-a-claim
+ https://www.freely.me/au/sustainability
+ https://www.freely.me/au/web-terms-of-use
+ https://www.freely.me/us
+ https://www.freely.me/us/get-help
+ https://www.freely.me/us/make-a-claim
+ https://www.freely.me/us/sustainability
+ https://www.freely.me/us/web-terms-of-use
+Test Steps:
+1.	 Navigate to each URL 
+2.	Verify the Freely logo is displayed in the header.
+3.	Repeat step 2 for all the pages appears in the website
+
+Scenario 10 — App Download and Installation
+URL: https://www.freely.me/us/app
+Objective: Verify that the app can be downloaded and installed successfully.
+Steps:
+1.	Navigate to the app download page.
+2.	Click the "Download" button for the appropriate platform (iOS or Android).
+3.	Verify redirection to the respective app store.
+4.	Download and install the app.
+5.	Open the app and verify that it launches without errors.
+
+
+
+

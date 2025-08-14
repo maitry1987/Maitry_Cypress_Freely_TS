@@ -1,0 +1,16 @@
+{
+  "name": "maitry_freely_manual_automation_ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run --spec 'cypress/e2e/SC01_home.cy.js,cypress/e2e/SC04_faq.cy.js,cypress/e2e/SC09_header.cy.js'",
+  "cypress:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}
